@@ -1,0 +1,29 @@
+# Folders
+venv/
+.vscode/
+.ipynb_checkpoints/
+__pycache__
+datasets/disease_datasets/metabolomics_workbench
+datasets/disease_datasets/metabolights
+datasets/metabolomics_workbench/
+datasets/metabolights/
+datasets/disease_datasets/bak/*
+models/
+logs/
+out_*
+outputs*/
+venv/
+*venv*/
+*playground*
+*slurm*
+
+# Files
+*.pickle
+*.pyc
+*.out
+*.pt
+*.py#
+*.ipynbx
+*.zip
+demo_*
+demo.*
